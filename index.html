@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Valentine For My Love 💌</title>
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body
+    class="font-serif text-slate-800 flex items-center justify-center p-4 sm:p-8"
+  >
+    <!-- Floating Hearts -->
+    <div id="particles-container"></div>
+
+    <main
+      class="relative z-10 w-full max-w-4xl flex items-center justify-center min-h-[600px]"
+    >
+      <!-- Envelope -->
+      <div
+        class="perspective w-full flex items-center justify-center visible-state"
+        id="envelope-container"
+      >
+        <div
+          class="relative cursor-pointer group"
+          id="envelope-card"
+          onclick="openLetter()"
+          style="width: 216px; height: 144px"
+        >
+          <!-- Body Envelope -->
+          <div
+            class="relative w-full h-full rounded-lg shadow-2xl overflow-hidden bg-gradient-to-b from-gray-50 to-gray-100 border border-gray-200"
+          >
+            <!-- Bottom Part -->
+            <div
+              class="absolute inset-0 bg-gradient-to-b from-gray-100 to-gray-200"
+            ></div>
+
+            <!-- Top Flap -->
+            <div class="absolute top-0 left-0 w-full h-1/2 overflow-hidden">
+              <div
+                class="absolute top-0 left-0 w-full h-full bg-gradient-to-b from-white to-gray-200"
+                style="clip-path: polygon(0 0, 100% 0, 50% 100%)"
+              ></div>
+            </div>
+
+            <!-- Heart Seal -->
+            <div class="absolute inset-0 flex items-center justify-center z-10">
+              <div
+                class="w-10 h-10 rounded-full bg-pink-500 flex items-center justify-center shadow-lg transition duration-300 group-hover:scale-110 group-hover:shadow-pink-300/50"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="white"
+                  class="w-5 h-5"
+                >
+                  <path
+                    d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 
+                     2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 
+                     4.5 2.09C13.09 3.81 14.76 3 16.5 3 
+                     19.58 3 22 5.42 22 8.5c0 3.78-3.4 
+                     6.86-8.55 11.54L12 21.35z"
+                  />
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Letter -->
+      <div
+        class="hidden-state absolute inset-0 flex items-center justify-center"
+        id="letter-container"
+      >
+        <article
+          class="relative bg-white/95 rounded-2xl shadow-2xl w-[95%] max-w-5xl h-[85vh] flex flex-col lg:flex-row gap-8 p-8"
+        >
+          <!-- Cute Close Button -->
+          <button
+            onclick="closeLetter()"
+            class="absolute top-3 right-3 z-20 w-8 h-8 rounded-full bg-pink-200 hover:bg-pink-400 text-pink-700 hover:text-white flex items-center justify-center text-sm shadow-md transition duration-300"
+          >
+            ✕
+          </button>
+
+          <!-- Left -->
+          <section class="w-full lg:w-1/2 flex items-center">
+            <img
+              src="assets/images/bong_cute.jpg"
+              class="rounded-xl shadow-lg aspect-[3/4] object-cover w-full max-h-[75vh]"
+            />
+          </section>
+
+          <!-- Right: layout cố định, không scroll -->
+          <section class="w-full lg:w-1/2 flex flex-col min-h-0 h-full">
+            <div
+              class="relative bg-white rounded-xl shadow-inner border border-gray-100 px-6 py-5 text-[11.5px] leading-[1.5] tracking-normal w-full h-full overflow-hidden flex flex-col"
+            >
+              <!-- Decorative Lines -->
+              <div class="absolute inset-0 pointer-events-none rounded-xl">
+                <div
+                  class="h-full w-full bg-[repeating-linear-gradient(to_bottom,transparent,transparent_23px,#f3f4f6_24px)] opacity-60 rounded-xl"
+                ></div>
+              </div>
+
+              <div
+                class="relative z-10 text-gray-700 flex-none letter-vn"
+                style="word-break: normal; overflow-wrap: normal;"
+              >
+                <!-- Date -->
+                <p class="text-gray-400 text-xs mb-4">14/02/2026</p>
+
+                <!-- Greeting -->
+                <p class="mb-3 font-medium">Dear chị Bông,</p>
+
+                <!-- Content -->
+                <div class="space-y-3 text-left">
+                  <p>Xin phép được xưng anh ạ =))</p>
+
+                  <p>
+                    Dù cả hai chúng ta chỉ mới gặp nhau được một tháng thôi,
+                    nhưng với anh, khoảng thời gian ấy lại mang ý nghĩa đặc biệt
+                    hơn bất cứ điều gì. Từ những cuộc trò chuyện đầu tiên, những
+                    lần cười cùng nhau, đến những khoảnh khắc giản dị nhất, tất
+                    cả đều khiến trái tim anh rung động.
+                  </p>
+
+                  <p>
+                    Anh không biết tương lai sẽ dài bao lâu, nhưng anh biết rằng
+                    hiện tại, mỗi ngày có em đều là một ngày thật đẹp. Cảm ơn em
+                    vì đã xuất hiện, vì đã mang đến cho anh cảm giác ấm áp, bình
+                    yên và cả những điều ngọt ngào mà trước đây anh chưa từng
+                    nghĩ mình sẽ có.
+                  </p>
+
+                  <p>
+                    Valentine này, anh chỉ muốn nói rằng anh trân trọng em rất
+                    nhiều, và mong rằng chúng ta sẽ cùng nhau viết tiếp những
+                    trang yêu thương phía trước, nhẹ nhàng nhưng đầy ắp yêu
+                    thương.
+                  </p>
+                </div>
+
+                <!-- Closing (căng lề phải) -->
+                <div class="mt-4 flex-shrink-0 text-right">
+                  <p>Mãi iu,</p>
+                  <p class="mt-1 font-semibold">Huycuteee</p>
+                </div>
+              </div>
+            </div>
+          </section>
+        </article>
+      </div>
+    </main>
+
+    <!-- Hidden Audio -->
+    <audio
+      id="bgMusic"
+      src="assets/music/Albert_Posis_-_Everlasting_CeeNaija.com_.mp3"
+      loop
+    ></audio>
+
+    <script src="script.js"></script>
+  </body>
+</html>

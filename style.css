@@ -1,0 +1,79 @@
+body {
+  background: linear-gradient(135deg, #ffd6e8 0%, #ffb3d9 100%);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Floating hearts */
+.heart-particle {
+  position: fixed;
+  pointer-events: none;
+  z-index: 0;
+  color: rgba(240, 66, 139, 0.3);
+  animation: rise 10s linear infinite;
+}
+
+@keyframes rise {
+  0% {
+    transform: translateY(110vh) rotate(0deg);
+    opacity: 0;
+  }
+  10% { opacity: 0.8; }
+  90% { opacity: 0.8; }
+  100% {
+    transform: translateY(-10vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+/* 3D Flip */
+.perspective {
+  perspective: 1000px;
+}
+
+.flip-card-inner {
+  transition: transform 0.8s;
+  transform-style: preserve-3d;
+}
+
+.flipped .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+.flip-front,
+.flip-back {
+  backface-visibility: hidden;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+
+.flip-back {
+  transform: rotateY(180deg);
+}
+
+/* Letter content: font + rendering cho tiếng Việt đúng spacing, không tách dấu */
+.letter-vn {
+  font-family: "Noto Serif", "Times New Roman", Georgia, serif;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  word-spacing: normal;
+  letter-spacing: 0;
+  font-variant: normal;
+}
+.letter-vn p,
+.letter-vn div.space-y-3 {
+  word-break: normal;
+  overflow-wrap: break-word;
+}
+
+.hidden-state {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.5s ease;
+}
+
+.visible-state {
+  opacity: 1;
+  pointer-events: auto;
+}
