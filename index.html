@@ -79,34 +79,37 @@
         </div>
       </div>
 
-      <!-- Letter -->
+      <!-- Letter: scroll nằm trong card, ẩn thanh scroll -->
       <div
-        class="hidden-state absolute inset-0 flex items-center justify-center"
+        class="hidden-state absolute inset-0 flex items-center justify-center overflow-hidden p-3 sm:p-4"
         id="letter-container"
       >
-        <article
-          class="relative bg-white/95 rounded-2xl shadow-2xl w-[95%] max-w-5xl h-[85vh] flex flex-col lg:flex-row gap-8 p-8"
+        <div
+          class="letter-scroll w-full max-w-5xl max-h-[calc(100vh-1.5rem)] sm:max-h-[calc(100vh-2rem)] overflow-y-auto rounded-2xl shadow-2xl bg-white/95 flex flex-col"
         >
-          <!-- Cute Close Button -->
-          <button
-            onclick="closeLetter()"
-            class="absolute top-3 right-3 z-20 w-8 h-8 rounded-full bg-pink-200 hover:bg-pink-400 text-pink-700 hover:text-white flex items-center justify-center text-sm shadow-md transition duration-300"
+          <article
+            class="relative flex flex-col lg:flex-row gap-4 sm:gap-6 lg:gap-8 p-4 sm:p-6 lg:p-8 flex-none"
           >
-            ✕
-          </button>
+            <!-- Cute Close Button -->
+            <button
+              onclick="closeLetter()"
+              class="absolute top-3 right-3 z-20 w-8 h-8 rounded-full bg-pink-200 hover:bg-pink-400 text-pink-700 hover:text-white flex items-center justify-center text-sm shadow-md transition duration-300"
+            >
+              ✕
+            </button>
 
-          <!-- Left -->
-          <section class="w-full lg:w-1/2 flex items-center">
-            <img
-              src="assets/images/bong_cute.jpg"
-              class="rounded-xl shadow-lg aspect-[3/4] object-cover w-full max-h-[75vh]"
-            />
-          </section>
+            <!-- Left: ảnh, scroll chung với nội dung bên dưới -->
+            <section class="w-full lg:w-1/2 flex-shrink-0 flex justify-center lg:items-center">
+              <img
+                src="assets/images/bong_cute.jpg"
+                class="rounded-xl shadow-lg object-cover w-full max-w-sm lg:max-h-[75vh] lg:max-w-none aspect-[3/4]"
+              />
+            </section>
 
-          <!-- Right: layout cố định, không scroll -->
-          <section class="w-full lg:w-1/2 flex flex-col min-h-0 h-full">
+          <!-- Right: nội dung thư -->
+          <section class="w-full lg:w-1/2 flex flex-col min-h-0 flex-shrink-0">
             <div
-              class="relative bg-white rounded-xl shadow-inner border border-gray-100 px-6 py-5 text-[11.5px] leading-[1.5] tracking-normal w-full h-full overflow-hidden flex flex-col"
+              class="relative bg-white rounded-xl shadow-inner border border-gray-100 px-5 sm:px-6 py-5 text-[11.5px] leading-[1.5] tracking-normal w-full flex flex-col"
             >
               <!-- Decorative Lines -->
               <div class="absolute inset-0 pointer-events-none rounded-xl">
@@ -161,7 +164,8 @@
               </div>
             </div>
           </section>
-        </article>
+          </article>
+        </div>
       </div>
     </main>
 

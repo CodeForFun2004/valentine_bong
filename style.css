@@ -67,6 +67,21 @@ body {
   overflow-wrap: break-word;
 }
 
+/* Letter: scroll trong card, ẩn thanh scroll */
+.letter-scroll {
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.letter-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+#letter-container {
+  overflow: hidden;
+}
+
 .hidden-state {
   opacity: 0;
   pointer-events: none;
